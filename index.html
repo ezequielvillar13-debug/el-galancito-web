@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+  <base href="/el-galancito-web/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Galáncito - Hamburguesas &amp; Hot Dogs</title>
+<meta name="description" content="El Galáncito: hamburguesas y hot dogs. ¡SABOR QUE SE ANTOJA!! Av. de las Flores #25, Col. Hacienda de la Luz, C.P. 52929. Miércoles a domingo, 2:00 pm a 10:00 pm. ¡El sabor que se antoja! Pide para pickup o por WhatsApp.">
+<meta name="theme-color" content="#C4161C">
+<meta property="og:title" content="El Galáncito · Hamburguesas &amp; Hot Dogs">
+<meta property="og:description" content="SABOR QUE SE ANTOJA!! Av. de las Flores #25, Col. Hacienda de la Luz. Miércoles a domingo, 2:00 pm a 10:00 pm.">
+<meta property="og:image" content="assets/img/logo-900.webp">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/img/hero-vaquera.webp" as="image">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261127-v5">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"El Galáncito","description":"Hamburguesas y hot dogs. SABOR QUE SE ANTOJA!!","telephone":"+525648464796","address":{"@type":"PostalAddress","streetAddress":"Av. de las Flores #25","addressLocality":"Col. Hacienda de la Luz","postalCode":"52929","addressRegion":"Estado de México","addressCountry":"MX"},"geo":{"@type":"GeoCoordinates","latitude":19.59813,"longitude":-99.2246501},"hasMap":"https://maps.app.goo.gl/zTvSg2g6Yit2keZ96","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"14:00","closes":"22:00"},"servesCuisine":["Hamburguesas","Hot dogs"]}
+</script>
+
+</head>
+<body>
+
+<a class="skip" href="#menu">Saltar al menú</a>
+
+<!-- ===== Top bar ===== -->
+<header class="topbar" id="top">
+  <div class="topbar__in">
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="#top" aria-label="El Galáncito, inicio">
+      <img src="assets/img/logo-220.webp?v=20261127-v5" srcset="assets/img/logo-220.webp?v=20261127-v5 1x, assets/img/logo-440.webp?v=20261127-v5 2x" alt="El Galáncito · Hamburguesas &amp; Hot Dogs" width="220" height="215">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#menu">Menú</a>
+      <a href="#combos">Combos</a>
+      <a href="#promos">Promos</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="btn btn--yellow" href="#pedir">Pedir <span class="cart-count" hidden>0</span></a>
+  </div>
+  <div class="checker" aria-hidden="true"></div>
+</header>
+
+<!-- ===== Drawer (mobile / hamburger) ===== -->
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer__panel" role="dialog" aria-label="Menú de navegación">
+    <button class="drawer__close" aria-label="Cerrar menú">×</button>
+    <img class="drawer__logo" src="assets/img/logo-440.webp?v=20261127-v5" alt="" width="180" height="174">
+    <a href="#menu">Menú</a>
+    <a href="#combos">Combos</a>
+    <a href="#promos">Promos</a>
+    <a href="#complementos">Complementos</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a class="btn btn--yellow" href="#pedir">Pedir ahora <span class="cart-count" hidden>0</span></a>
+  </div>
+</div>
+
+<main>
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <picture class="hero__bg">
+    <img src="assets/img/hero-vaquera.webp?v=20261127-v5" alt="Hamburguesa La Vaquera de El Galáncito con aros de cebolla y queso americano" width="1024" height="1024" fetchpriority="high">
+  </picture>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__in">
+    <p class="kicker"><span class="dot"></span> SABOR QUE SE ANTOJA!!</p>
+    <h1>¿Cómo quieres <em>hoy</em> tu pedido?</h1>
+    <div class="hero__cta">
+      <a class="pill" href="#pedir" data-fulfillment="pickup">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        Pickup
+      </a>
+      <a class="pill" href="#pedir" data-fulfillment="entrega">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h2.2a2.2 2.2 0 0 0 4.2 0h3.2a2.2 2.2 0 0 0 4.2 0H20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 17V8.5L12 5l8 3.5V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        A domicilio
+      </a>
+    </div>
+    <p class="hero__tag">¡El sabor que se antoja!</p>
+  </div>
+</section>
+
+<!-- ===== Category strip ===== -->
+<nav class="cats" aria-label="Categorías">
+  <div class="cats__in">
+    <a href="#hamburguesas"><img src="assets/img/cat-hamburguesas.webp?v=20261127-v5" alt="" width="240" height="240" loading="lazy"><span>Hamburguesas</span></a>
+    <a href="#hotdogs"><img src="assets/img/cat-hotdogs.webp?v=20261127-v5" alt="" width="240" height="240" loading="lazy"><span>Hot Dogs</span></a>
+    <a href="#complementos"><img src="assets/img/cat-complementos.webp?v=20261127-v5" alt="" width="240" height="240" loading="lazy"><span>Complementos</span></a>
+    <a href="#combos"><img src="assets/img/cat-combos.webp?v=20261127-v5" alt="" width="240" height="240" loading="lazy"><span>Combos</span></a>
+    <a href="#bebidas"><img src="assets/img/cat-bebidas.webp?v=20261127-v5" alt="" width="240" height="240" loading="lazy"><span>Bebidas</span></a>
+    <a href="#extras"><img src="assets/img/cat-extras.webp?v=20261127-v5" alt="" width="240" height="240" loading="lazy"><span>Extras</span></a>
+  </div>
+</nav>
+
+<!-- ===== Menu ===== -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="fold" data-fold-mobile="open">
+    <header class="sec-head" id="hamburguesas">
+      <h2 class="banner">Hamburguesas</h2>
+      <p>Pan parrillero, carne roast beef y nuestra salsa especial de la casa.</p>
+      <button type="button" class="fold__btn" aria-expanded="true" aria-controls="fold-hamburguesas" aria-label="Mostrar u ocultar Hamburguesas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </header>
+    <div class="fold__panel" id="fold-hamburguesas"><div class="fold__in">
+    <div class="grid">
+      <article class="card">
+        <div class="media"><img src="assets/img/la-original.webp?v=20261127-v5" srcset="assets/img/la-original.webp?v=20261127-v5 1x, assets/img/la-original@2x.webp?v=20261127-v5 2x" alt="Hamburguesa La Original" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>La Original</h3>
+          <p>Hamburguesa con 100 g de carne roast beef, 1 pz queso americano, lechuga, jitomate, 15 g de salsa especial de la casa, 15 g cebolla especial de la casa, pan parrillero.</p>
+          <div class="card__buy">
+            <span class="price">$69</span>
+            <button type="button" class="btn-add" data-product="la-original" data-name="La Original" data-price="69" data-cat="Hamburguesas">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><img src="assets/img/la-tropical.webp?v=20261127-v5" alt="Hamburguesa La Tropical" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>La Tropical</h3>
+          <p>Hamburguesa con 100 g de carne roast beef, 1 pz queso americano, 1 rebanada de piña, lechuga, jitomate, 15 g de salsa especial de la casa, 15 g cebolla especial de la casa, pan parrillero.</p>
+          <div class="card__buy">
+            <span class="price">$79</span>
+            <button type="button" class="btn-add" data-product="la-tropical" data-name="La Tropical" data-price="79" data-cat="Hamburguesas">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><img src="assets/img/la-vaquera.webp?v=20261127-v5" alt="Hamburguesa La Vaquera" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>La Vaquera</h3>
+          <p>Hamburguesa con 100 g de carne roast beef, 1 pz queso americano, 2 aros de cebolla crujientes, 15 g de toque de BBQ, lechuga, jitomate, 15 g de salsa especial de la casa, 15 g cebolla especial de la casa, pan parrillero.</p>
+          <div class="card__buy">
+            <span class="price">$89</span>
+            <button type="button" class="btn-add" data-product="la-vaquera" data-name="La Vaquera" data-price="89" data-cat="Hamburguesas">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card card--hot">
+        <span class="badge">Doble carne</span>
+        <div class="media"><img src="assets/img/monster.webp?v=20261127-v5" srcset="assets/img/monster.webp?v=20261127-v5 1x, assets/img/monster@2x.webp?v=20261127-v5 2x" alt="Hamburguesa Monster" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>Monster</h3>
+          <p>Hamburguesa con 2 pzs (100 g c/u) de carne roast beef, 2 rebanadas de queso americano, lechuga, jitomate, 15 g de salsa especial de la casa, 15 g cebolla especial de la casa, 15 g de tocino crujiente, pan parrillero.</p>
+          <div class="card__buy">
+            <span class="price">$120</span>
+            <button type="button" class="btn-add" data-product="monster" data-name="Monster" data-price="120" data-cat="Hamburguesas">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    </div></div>
+    </div>
+
+    <div class="fold" data-fold-mobile="open">
+    <header class="sec-head" id="hotdogs">
+      <h2 class="banner">Hot Dogs</h2>
+      <p>Pan suave, queso americano y cebolla especial de la casa.</p>
+      <button type="button" class="fold__btn" aria-expanded="true" aria-controls="fold-hotdogs" aria-label="Mostrar u ocultar Hot Dogs"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </header>
+    <div class="fold__panel" id="fold-hotdogs"><div class="fold__in">
+    <div class="grid">
+      <article class="card">
+        <div class="media"><img src="assets/img/el-galancito.webp?v=20261127-v5" alt="Hot dog El Galancito" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>El Galancito</h3>
+          <p>Salchicha jugosa, 1 pz queso americano, 15 g cebollita especial de la casa, pan suave.</p>
+          <div class="card__buy">
+            <span class="price">$40</span>
+            <button type="button" class="btn-add" data-product="el-galancito" data-name="El Galancito" data-price="40" data-cat="Hot Dogs">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><img src="assets/img/el-grasoso.webp?v=20261127-v5" alt="Hot dog El Grasoso" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>El Grasoso</h3>
+          <p>Deliciosa salchicha, 1 pz queso americano, 15 g tocino, 15 g cebolla especial de la casa, pan suave.</p>
+          <div class="card__buy">
+            <span class="price">$60</span>
+            <button type="button" class="btn-add" data-product="el-grasoso" data-name="El Grasoso" data-price="60" data-cat="Hot Dogs">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><img src="assets/img/el-bufalo.webp?v=20261127-v5" alt="Hot dog El Búfalo" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>El Búfalo</h3>
+          <p>Deliciosa salchicha de res, 15 g tocino, 15 g cebolla especial de la casa, pan suave.</p>
+          <div class="card__buy">
+            <span class="price">$65</span>
+            <button type="button" class="btn-add" data-product="el-bufalo" data-name="El Búfalo" data-price="65" data-cat="Hot Dogs">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><img src="assets/img/el-grandulon.webp?v=20261127-v5" alt="Hot dog El Grandulón" width="640" height="520" loading="lazy"></div>
+        <div class="card__body">
+          <h3>El Grandulón</h3>
+          <p>Deliciosa salchicha de res jumbo, 1 pz queso americano, 15 g cebolla especial de la casa, pan suave.</p>
+          <div class="card__buy">
+            <span class="price">$120</span>
+            <button type="button" class="btn-add" data-product="el-grandulon" data-name="El Grandulón" data-price="120" data-cat="Hot Dogs">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    </div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== Combos & Promos ===== -->
+<section class="combos" id="combos">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <h2 class="banner banner--yellow">Combos</h2>
+      <p>Combos y promociones de miércoles a domingo.</p>
+    </header>
+    <div class="combo-grid">
+      <article class="combo">
+        <div class="media"><img src="assets/img/combo-clasico.webp?v=20261127-v5" alt="Combo Clásico" width="640" height="480" loading="lazy"></div>
+        <h3>Combo Clásico</h3>
+        <p>Hamburguesa galancita clásica + papas + refresco</p>
+        <div class="card__buy">
+          <span class="price price--light">$149</span>
+          <button type="button" class="btn-add" data-product="combo-clasico" data-name="Combo Clásico" data-price="149" data-cat="Combos">Agregar</button>
+        </div>
+      </article>
+      <article class="combo">
+        <div class="media"><img src="assets/img/combo-doble.webp?v=20261127-v5" alt="Combo Doble Actitud" width="640" height="480" loading="lazy"></div>
+        <h3>Combo Doble Actitud</h3>
+        <p>Monster + papas pimienta-limón + refresco</p>
+        <div class="card__buy">
+          <span class="price price--light">$179</span>
+          <button type="button" class="btn-add" data-product="combo-doble" data-name="Combo Doble Actitud" data-price="179" data-cat="Combos">Agregar</button>
+        </div>
+      </article>
+      <article class="combo">
+        <div class="media"><img src="assets/img/combo-hotdog.webp?v=20261127-v5" alt="Combo Hot Dog" width="640" height="480" loading="lazy"></div>
+        <h3>Combo Hot Dog</h3>
+        <p>El Galancito + papas pimienta-limón + refresco</p>
+        <div class="card__buy">
+          <span class="price price--light">$109</span>
+          <button type="button" class="btn-add" data-product="combo-hotdog" data-name="Combo Hot Dog" data-price="109" data-cat="Combos">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="promos" id="promos">
+      <article class="promo">
+        <span class="x2">x2</span>
+        <div class="media"><img src="assets/img/combo-2galancitos.webp?v=20261127-v5" alt="Promo 2 Galancitos" width="640" height="480" loading="lazy"></div>
+        <div>
+          <h3>2 Galancitos</h3>
+          <p>2 hot dogs El Galancito</p>
+          <div class="card__buy">
+            <span class="price price--light">$70</span>
+            <button type="button" class="btn-add" data-product="2-galancitos" data-name="2 Galancitos" data-price="70" data-cat="Promos">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="promo">
+        <span class="x2">x2</span>
+        <div class="media"><img src="assets/img/combo-promo.webp?v=20261127-v5" alt="Promo Galancillos" width="640" height="480" loading="lazy"></div>
+        <div>
+          <h3>Promo Galancillos</h3>
+          <p>2 hot dogs El Búfalo</p>
+          <div class="card__buy">
+            <span class="price price--light">$100</span>
+            <button type="button" class="btn-add" data-product="promo-galancillos" data-name="Promo Galancillos" data-price="100" data-cat="Promos">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Complementos / Bebidas / Extras ===== -->
+<section class="sides">
+  <div class="wrap sides__grid">
+    <div class="side-col fold" id="complementos" data-fold-mobile="open">
+      <div class="side-col__head"><h2 class="banner banner--sm">Complementos</h2><button type="button" class="fold__btn" aria-expanded="true" aria-controls="fold-complementos" aria-label="Mostrar u ocultar Complementos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="fold__panel" id="fold-complementos"><div class="fold__in">
+      <ul class="list">
+        <li>
+          <img src="assets/img/s-papas-pimienta.webp?v=20261127-v5" alt="" width="320" height="320" loading="lazy">
+          <span class="list__name">Papas pimienta-limón</span>
+          <span class="price">$45</span>
+          <button type="button" class="btn-add" data-product="papas" data-name="Papas pimienta-limón" data-price="45" data-cat="Complementos">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/s-papas-queso.webp?v=20261127-v5" alt="" width="320" height="320" loading="lazy">
+          <span class="list__name">Papas con queso</span>
+          <span class="price">$55</span>
+          <button type="button" class="btn-add" data-product="papas-queso" data-name="Papas con queso" data-price="55" data-cat="Complementos">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/s-aros.webp?v=20261127-v5" alt="" width="320" height="320" loading="lazy">
+          <span class="list__name">Aros de cebolla</span>
+          <span class="price">$60</span>
+          <button type="button" class="btn-add" data-product="aros" data-name="Aros de cebolla" data-price="60" data-cat="Complementos">Agregar</button>
+        </li>
+      </ul>
+      </div></div>
+    </div>
+    <div class="side-col fold" id="bebidas" data-fold-mobile="closed">
+      <div class="side-col__head"><h2 class="banner banner--sm">Bebidas</h2><button type="button" class="fold__btn" aria-expanded="true" aria-controls="fold-bebidas" aria-label="Mostrar u ocultar Bebidas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="fold__panel" id="fold-bebidas"><div class="fold__in">
+      <ul class="list list--drinks">
+        <li>
+          <img src="assets/img/s-horchata.webp?v=20261127-v5" alt="" width="320" height="320" loading="lazy">
+          <span class="list__name">Horchata <small>Agua fresca 500 ml</small></span>
+          <span class="price">$25</span>
+          <button type="button" class="btn-add" data-product="horchata" data-name="Horchata" data-price="25" data-cat="Bebidas">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/s-jamaica.webp?v=20261127-v5" alt="" width="320" height="320" loading="lazy">
+          <span class="list__name">Jamaica <small>Agua fresca 500 ml</small></span>
+          <span class="price">$25</span>
+          <button type="button" class="btn-add" data-product="jamaica" data-name="Jamaica" data-price="25" data-cat="Bebidas">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/s-limon.webp?v=20261127-v5" alt="" width="320" height="320" loading="lazy">
+          <span class="list__name">Limón con chía <small>Agua fresca 500 ml</small></span>
+          <span class="price">$25</span>
+          <button type="button" class="btn-add" data-product="limon-chia" data-name="Limón con chía" data-price="25" data-cat="Bebidas">Agregar</button>
+        </li>
+        <li class="noimg">
+          <span class="ico" aria-hidden="true">🥤</span>
+          <span class="list__name">Refresco <small>Coca-Cola, Coca-Cola Sin Azúcar, Sprite, Fanta, Fresca, Sidral Mundet</small></span>
+          <span class="price">$30</span>
+          <button type="button" class="btn-add" data-product="refresco" data-name="Refresco" data-price="30" data-cat="Bebidas">Agregar</button>
+        </li>
+      </ul>
+      </div></div>
+    </div>
+    <div class="side-col fold" id="extras" data-fold-mobile="closed">
+      <div class="side-col__head"><h2 class="banner banner--sm">Extras</h2><button type="button" class="fold__btn" aria-expanded="true" aria-controls="fold-extras" aria-label="Mostrar u ocultar Extras"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="fold__panel" id="fold-extras"><div class="fold__in">
+      <ul class="list list--tiles">
+        <li>
+          <img src="assets/img/x-tocino.webp?v=20261127-v5" alt="" width="480" height="320" loading="lazy">
+          <span class="list__name">Tocino</span>
+          <span class="price">$15</span>
+          <button type="button" class="btn-add" data-product="extra-tocino" data-name="Tocino (extra)" data-price="15" data-cat="Extras">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/x-pina.webp?v=20261127-v5" alt="" width="480" height="320" loading="lazy">
+          <span class="list__name">Piña</span>
+          <span class="price">$15</span>
+          <button type="button" class="btn-add" data-product="extra-pina" data-name="Piña (extra)" data-price="15" data-cat="Extras">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/x-queso.webp?v=20261127-v5" alt="" width="480" height="320" loading="lazy">
+          <span class="list__name">Queso americano</span>
+          <span class="price">$15</span>
+          <button type="button" class="btn-add" data-product="extra-queso" data-name="Queso americano (extra)" data-price="15" data-cat="Extras">Agregar</button>
+        </li>
+        <li>
+          <img src="assets/img/x-cebolla.webp?v=20261127-v5" alt="" width="480" height="320" loading="lazy">
+          <span class="list__name">Cebolla especial</span>
+          <span class="price">$15</span>
+          <button type="button" class="btn-add" data-product="extra-cebolla" data-name="Cebolla especial (extra)" data-price="15" data-cat="Extras">Agregar</button>
+        </li>
+      </ul>
+      </div></div>
+    </div>
+  </div>
+  <p class="wrap note">Precios en MXN.</p>
+</section>
+
+<!-- ===== Pedir ===== -->
+<!-- El número de WhatsApp se configura en assets/js/main.js, constante WHATSAPP_NUMBER.
+     Mientras sea el placeholder 521XXXXXXXXXX, se muestra el aviso de prueba en esta sección. -->
+<section class="pedir" id="pedir">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="banner">Pide aquí</h2>
+      <p id="pedir-intro">Primero elige cómo lo quieres: recoger en el local o a domicilio.</p>
+    </header>
+
+    <div class="pedir-choose" id="pedido-elige" role="group" aria-label="Cómo quieres tu pedido" tabindex="-1">
+      <button type="button" class="choose-btn" id="elige-pickup" data-fulfillment="pickup" aria-pressed="false">
+        <span class="choose-btn__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </span>
+        <span class="choose-btn__title">Pickup</span>
+        <span class="choose-btn__sub">Recoger en el local</span>
+      </button>
+      <button type="button" class="choose-btn" id="elige-entrega" data-fulfillment="entrega" aria-pressed="false">
+        <span class="choose-btn__icon" aria-hidden="true">🛵</span>
+        <span class="choose-btn__title">A domicilio</span>
+        <span class="choose-btn__sub">Te lo llevamos con DiDi</span>
+      </button>
+    </div>
+
+    <div class="pedir-didi-direct" id="pedido-didi-direct" hidden>
+      <a class="btn btn--yellow btn--block" id="pedir-didi" href="#" target="_blank" rel="noopener">Pedir a domicilio con DiDi</a>
+      <p class="pedir-help">Se abre tu tienda en DiDi Tu Negocio para armar el pedido y pedirlo con un repartidor.</p>
+    </div>
+
+    <div class="wa-note" id="wa-placeholder-note" hidden>
+      Este enlace todavía usa un número de prueba (<code>521XXXXXXXXXX</code>).
+      Cuando tengas WhatsApp Business, cámbialo en <code>assets/js/main.js</code>
+      en la línea de <code>const WHATSAPP_NUMBER</code>.
+    </div>
+
+    <div class="pedir__body" id="pedido-cuerpo" hidden>
+    <div class="pedir__grid">
+      <div>
+        <h3 class="pedir__label">Agregar al pedido</h3>
+        <div id="pedir-catalogo" class="pedir-catalogo"></div>
+      </div>
+      <aside class="pedir-ticket" aria-live="polite">
+        <h3 class="pedir__label">Tu pedido</h3>
+        <p class="pedir-vacio" id="pedir-vacio">Aún no hay productos. Agrega del menú o de la lista de la izquierda.</p>
+        <ul class="pedir-carrito" id="pedir-carrito"></ul>
+        <div class="pedir-total">
+          <span id="pedir-total-label">Total</span>
+          <span class="price" id="pedir-total">$0</span>
+        </div>
+        <div class="pedir-form">
+          <label>Tu nombre <small>(opcional)</small>
+            <input type="text" id="pedido-nombre" name="nombre" autocomplete="name" placeholder="Cómo te llamas">
+          </label>
+          <fieldset id="pedido-tipo-box" hidden>
+            <legend>¿Cómo lo quieres?</legend>
+            <label class="radio"><input type="radio" name="pedido-tipo" value="pickup" checked> Recoger en el local</label>
+            <label class="radio"><input type="radio" name="pedido-tipo" value="entrega"> Entrega a domicilio</label>
+          </fieldset>
+          <div class="pedir-entrega" id="pedido-entrega" hidden>
+            <div class="pedir-didi">
+              <p class="pedir-didi__badge">Te lo llevamos con DiDi 🛵</p>
+              <ol class="pedir-didi__steps">
+                <li>Envías tu pedido por WhatsApp.</li>
+                <li>Te confirmamos el costo de envío.</li>
+                <li>Un repartidor de DiDi lo lleva a tu puerta.</li>
+              </ol>
+            </div>
+            <label>Dirección completa <small>(calle, número y colonia)</small>
+              <input type="text" id="pedido-direccion" name="direccion" autocomplete="street-address" placeholder="Calle, número, colonia">
+            </label>
+            <label>Referencias <small>(opcional)</small>
+              <input type="text" id="pedido-referencias" name="referencias" placeholder="Color de casa, portón, entre calles">
+            </label>
+            <label>Teléfono <small>(opcional)</small>
+              <input type="tel" id="pedido-telefono" name="telefono" autocomplete="tel" inputmode="tel" placeholder="55 1234 5678">
+            </label>
+            <fieldset>
+              <legend>Método de pago</legend>
+              <label class="radio"><input type="radio" name="pedido-pago" value="Efectivo" checked> Efectivo</label>
+              <label class="radio"><input type="radio" name="pedido-pago" value="Transferencia"> Transferencia</label>
+            </fieldset>
+          </div>
+          <label>Notas <small>(opcional)</small>
+            <textarea id="pedido-notas" name="notas" rows="3" placeholder="Ej. sin cebolla, extra salsa, o indicaciones de entrega"></textarea>
+          </label>
+          <p class="pedir-error" id="pedido-error" hidden></p>
+        </div>
+        <a class="btn btn--yellow btn--block" id="pedir-whatsapp" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        <p class="pedir-help">Se abre WhatsApp con tu pedido listo para enviar.</p>
+      </aside>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Ubicación ===== -->
+<section class="loc" id="ubicacion">
+  <div class="wrap loc__in">
+    <img class="loc__logo" src="assets/img/logo-440.webp?v=20261127-v5" srcset="assets/img/logo-440.webp?v=20261127-v5 1x, assets/img/logo-900.webp?v=20261127-v5 2x" alt="Mascota de El Galáncito" width="440" height="429" loading="lazy">
+    <div>
+      <p class="kicker kicker--red"><span class="dot"></span> Ubicación</p>
+      <h2>SABOR QUE SE ANTOJA!!</h2>
+      <p class="loc__addr">Av. de las Flores #25, Col. Hacienda de la Luz, C.P. 52929</p>
+      <p>A un costado de Lulusa Café &amp; Wellness Market. Saliendo de clase, aquí te esperamos. Pide para recoger y llévatela calientita.</p>
+      <p class="loc__hours"><strong>Horario:</strong> miércoles a domingo, 2:00 pm a 10:00 pm. Cerrado lunes y martes.</p>
+      <p class="loc__review-note">¿Te gustó tu visita? Tu reseña en Google nos ayuda a que más gente nos encuentre.</p>
+      <div class="loc__cta">
+        <a class="btn btn--red" href="https://maps.app.goo.gl/zTvSg2g6Yit2keZ96" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn btn--ghost" href="#pedir">Pedir por WhatsApp</a>
+        <a class="btn btn--yellow" href="https://search.google.com/local/writereview?placeid=ChIJC-SbIngd0oURM0uzfawF5Ko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.8 14.7 9l6.6.6-5 4.4 1.5 6.4L12 16.8 6.2 20.4 7.7 14 2.7 9.6 9.3 9z"/></svg>Déjanos tu reseña en Google</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="foot">
+  <div class="checker checker--top" aria-hidden="true"></div>
+  <div class="wrap foot__in">
+    <img src="assets/img/logo-220.webp?v=20261127-v5" srcset="assets/img/logo-220.webp?v=20261127-v5 1x, assets/img/logo-440.webp?v=20261127-v5 2x" alt="El Galáncito" width="140" height="136" loading="lazy">
+    <div class="foot__txt">
+      <strong>El Galáncito</strong>
+      <span>Hamburguesas &amp; Hot Dogs · SABOR QUE SE ANTOJA!!</span>
+      <span>Av. de las Flores #25, Col. Hacienda de la Luz, C.P. 52929</span>
+      <span>Miércoles a domingo, 2:00 pm a 10:00 pm</span>
+      <a class="foot__review" href="https://search.google.com/local/writereview?placeid=ChIJC-SbIngd0oURM0uzfawF5Ko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.8 14.7 9l6.6.6-5 4.4 1.5 6.4L12 16.8 6.2 20.4 7.7 14 2.7 9.6 9.3 9z"/></svg>Déjanos tu reseña en Google</a>
+    </div>
+    <div class="social" aria-label="Redes sociales">
+      <a href="https://www.instagram.com/elgalan_cito" target="_blank" rel="noopener" aria-label="Instagram de El Galáncito"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a>
+      <a href="https://www.tiktok.com/@el.galancitoe" target="_blank" rel="noopener" aria-label="TikTok de El Galáncito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 3c.5 2.8 2.3 4.5 5 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+      <!-- Facebook: sin enlace público por ahora
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8Z" fill="currentColor"/></svg></a>
+      -->
+    </div>
+  </div>
+  <p class="foot__copy">© 2026 El Galáncito · ¡El sabor que se antoja!</p>
+</footer>
+
+<script src="assets/js/main.js?v=20261127-v5" defer></script>
+</body>
+</html>
