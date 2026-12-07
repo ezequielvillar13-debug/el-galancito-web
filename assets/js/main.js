@@ -1,7 +1,7 @@
 (() => {
   // Número de WhatsApp Business: código de país + número, sin +, espacios ni guiones.
   // México: 52 + 1 + 10 dígitos. Ejemplo: 5215512345678
-  const WHATSAPP_NUMBER = '525648464796';
+  const WHATSAPP_NUMBER = '5215562199187';
   const PLACEHOLDER_NUMBER = '521XXXXXXXXXX';
   // Pega aquí el enlace de tu tienda DiDi Tu Negocio (ej. https://...). Si está vacío, A domicilio usa WhatsApp.
   const DIDI_STORE_URL = '';
