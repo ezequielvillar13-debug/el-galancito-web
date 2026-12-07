@@ -272,13 +272,8 @@
     if (entregaBtn) {
       const title = entregaBtn.querySelector('.choose-btn__title');
       const sub = entregaBtn.querySelector('.choose-btn__sub');
-      if (hasDidiStore()) {
-        if (title) title.textContent = 'Pedir a domicilio con DiDi';
-        if (sub) sub.textContent = 'Se abre tu tienda en DiDi';
-      } else {
-        if (title) title.textContent = 'A domicilio';
-        if (sub) sub.textContent = 'Te lo llevamos con DiDi';
-      }
+      if (title) title.textContent = 'A domicilio';
+      if (sub) sub.textContent = 'Pide por WhatsApp';
     }
 
     const intro = $('#pedir-intro');
@@ -310,7 +305,9 @@
   };
 
   const setChoice = (val, { openDidi = true } = {}) => {
-    if (val !== 'pickup' && val !== 'entrega') return;
+    // A domicilio abre WhatsApp Business (5215562199187); no usar el formulario ni DiDi.
+    if (val === 'entrega') return;
+    if (val !== 'pickup') return;
     persistChoice(val);
     const radio = document.querySelector(`input[name="pedido-tipo"][value="${val}"]`);
     if (radio) radio.checked = true;
@@ -384,7 +381,10 @@
 
   render();
   const saved = getChoice();
-  if (saved === 'pickup' || saved === 'entrega') {
+  if (saved === 'entrega') {
+    try { sessionStorage.removeItem(FULFILLMENT_KEY); } catch (_) { /* ignore */ }
+    syncFulfillmentUI();
+  } else if (saved === 'pickup') {
     setChoice(saved, { openDidi: false });
   } else {
     syncFulfillmentUI();
